@@ -1,6 +1,9 @@
 # Changelog
 These are the list of changes to each version that has been released.
 
+## 4.1
+- [x] Updated Blazicons to v4.1.27
+
 ## 4.0
 - [x] Updated Blazicons to v4.0.21
 - [x] Upated Font Awesome to v7.3.1
